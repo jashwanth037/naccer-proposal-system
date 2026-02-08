@@ -1,0 +1,17 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+sqlalchemy==2.0.23
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+pydantic[email]==2.5.0
+python-jose==3.3.0
+passlib==1.7.4
+bcrypt==4.1.1
+transformers==4.35.0
+torch==2.9.1
+scikit-learn==1.8.0
+pytest==9.0.2
+pytest-cov==7.0.0
+httpx==0.28.1
+python-multipart==0.0.20

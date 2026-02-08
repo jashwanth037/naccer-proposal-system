@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+.venv
+*.log
+logs/
+.env
+.idea/
+.vscode/
+.DS_Store
+.git
+tests/
+naccer.db
