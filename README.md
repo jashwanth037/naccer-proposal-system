@@ -1,17 +1,62 @@
-# NaCCER R&D Proposal Auto-Evaluation System
+# NaCCER — R&D Proposal Evaluation System
 
-AI-powered system to automatically evaluate R&D proposals for coal industry relevance, technical feasibility, financial viability, and novelty.
+NaCCER is an AI-assisted proposal evaluation platform I built to automate the initial screening and scoring of R&D project proposals.  
+It evaluates each proposal across multiple technical and business-relevant dimensions and provides a PASS / REVIEW / FAIL verdict along with a risk assessment.
+
+This project combines backend APIs, frontend UI, secure authentication, and an ML-based scoring engine — all structured for clarity and extensibility.
+
+---
 
 ## Features
 
-- 🔐 User Authentication (JWT)
-- 📝 Proposal Submission & Management
-- 🤖 AI/ML Based Evaluation (Coal Industry Specific)
-- 📊 Real-time Scoring & Feedback
-- 📁 File Upload Support
-- 🎨 Professional UI
-- ✅ Full Test Coverage
-- 🚀 Production Ready
+- Proposal submission form with structured fields  
+- ML-based scoring across *6 key dimensions*: technical feasibility, financial viability, novelty, industry relevance, safety compliance, and environmental impact  
+- Backend REST APIs for evaluation & proposals  
+- Secure authentication with JWT and role-based access control  
+- Token refresh and auto logout on expiry  
+- Comprehensive test suite using `pytest` with isolated SQLite testing
+
+---
+
+## Tech Stack
+
+### Frontend
+- React.js  
+- Axios  
+- CSS
+
+### Backend
+- Python  
+- FastAPI  
+- SQLAlchemy ORM  
+- JWT Authentication  
+- pytest
+
+---
+
+## Why I Built This
+
+I wanted a platform that goes beyond simple manual evaluation by:
+
+- Reducing bias through objective scoring
+- Automating most of the repetitive assessment work
+- Allowing reviewers to focus on only borderline cases
+- Structuring backend validation and authentication correctly
+- Integrating ML scoring in a real-world workflow
+
+---
+
+## How It Works
+
+1. Users register and authenticate via JWT tokens
+2. Authenticated users submit R&D proposals
+3. Backend validates input using schema rules
+4. Proposal is sent to the ML scoring engine
+5. Scores are computed on each dimension
+6. Verdict (PASS / REVIEW / FAIL) and risk metrics are returned
+7. Role-based access control protects sensitive endpoints
+
+---
 
 ## Quick Start
 
@@ -58,13 +103,6 @@ naccer-proposal-system/
 ├── .github/
 │   └── workflows/
 └── README.md
-
-
-## Deployment
-
-- **Backend**: Render.com
-- **Frontend**: Vercel.com
-- **Database**: SQLite (upgradeable to PostgreSQL)
 
 ## Testing
 ```bash
